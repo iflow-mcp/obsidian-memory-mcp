@@ -1,5 +1,5 @@
 {
-  "name": "obsidian-memory-mcp",
+  "name": "@iflow-mcp/obsidian-memory-mcp",
   "version": "1.0.0",
   "description": "MCP server that stores AI memories as Markdown files for visualization in Obsidian's graph view",
   "license": "MIT",
